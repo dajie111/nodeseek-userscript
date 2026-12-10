@@ -18,13 +18,8 @@
                     parser: (data) => data.rates
                 },
                 {
-                    name: 'ExchangeRate-Host',
-                    url: 'https://api.exchangerate.host/latest?base=USD',
-                    parser: (data) => data.rates
-                },
-                {
-                    name: 'Fixer.io',
-                    url: 'https://api.fixer.io/latest?base=USD',
+                    name: 'AllRatesToday',
+                    url: 'https://allratestoday.com/api/compat/exchangerate-host/latest?base=USD',
                     parser: (data) => data.rates
                 }
             ]
